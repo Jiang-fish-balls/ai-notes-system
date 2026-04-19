@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: ai_notes_backend
+
+  servlet:
+    multipart:
+      max-file-size: -1       # 单个文件大小无限制
+      max-request-size: -1    # 总请求体大小无限制
